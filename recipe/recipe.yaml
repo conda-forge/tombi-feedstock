@@ -1,5 +1,5 @@
 context:
-  version: "1.11.4"
+  version: "1.12.0"
 
 package:
   name: tombi
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/tombi-toml/tombi/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: f4eb56a3c9578ecd854cdfe71e3f5ab0551f2d1f40a9cac173e0b080ec244688
+  sha256: 01f3f94be00b4643fa2fa777da8b414424174c8ec2904dfca3aa7d4179a5ef1b
 
 build:
   number: 0
